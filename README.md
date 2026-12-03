@@ -8,7 +8,7 @@
 
 ```ruby
 source 'https://github.com/ruixueyun/Specs.git'
-source 'https://cdn.cocoapods.org/'
+source 'https://github.com/CocoaPods/Specs.git'
 
 pod 'RXSDK_Pure', '4.0.0.1001'
 pod 'RXUIKit',    '4.0.0.1002'
@@ -20,7 +20,7 @@ pod 'RXUIKit',    '4.0.0.1002'
 pod install --repo-update
 ```
 
-`https://cdn.cocoapods.org/` 用于拉取微信、Facebook 等第三方依赖，需要保留。
+`https://github.com/CocoaPods/Specs.git` 用于拉取微信、Facebook 等第三方依赖，需要保留。
 
 ## 发布新版本（SDK 维护者）
 
